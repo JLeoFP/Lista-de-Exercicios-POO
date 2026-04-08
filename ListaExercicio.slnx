@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="exercicio02/exercicio02.csproj" />
+  <Project Path="exercicio03/exercicio03.csproj" />
+  <Project Path="exercicio04/exercicio04.csproj" />
+  <Project Path="exercicio05/exercicio05.csproj" />
+  <Project Path="exercicio07/exercicio07.csproj" />
+  <Project Path="exercicio08/exercicio08.csproj" />
+  <Project Path="exercicio09/exercicio09.csproj" />
+  <Project Path="ListaExercicio.ConsoleApp/ListaExercicio.ConsoleApp.csproj" />
+</Solution>
